@@ -49,6 +49,15 @@ Tu décides selon le design et le métier, jamais selon la facilité. L'élève 
 
 A : demande l'adresse ou les fichiers. Garde les textes qui marchent, dis franchement ce qui freine la cliente. B : récupère les maquettes ou captures dans `inspirations/`.
 
+## Montrer l'avancement (tout le long de l'étape)
+L'élève ne doit jamais attendre devant un écran muet.
+- **Une barre de progression** à chaque message de travail, toujours la même forme :
+  `🌕 Ton site · ▓▓▓▓░░░░░░ 4/10 · Section « Comment ça se passe » en cours`
+  Les 10 crans : textes · photos · haut de page · puis chaque section du plan · finition · prêt. Une ligne, pas plus.
+- **Le site qui se compose sous ses yeux** : dès que le haut de page existe, lance un aperçu local qui se recharge tout seul (version React : `npm run dev` ; version légère : `npx -y live-server site --port=5173 --no-browser`, en arrière-plan) et ouvre-le dans son navigateur (`open http://localhost:5173` sur Mac, `start …` sur Windows). Dis-lui : « Garde cet onglet ouvert : ton site se construit section par section, il se met à jour tout seul. »
+- À chaque section finie : une ligne de barre + ce qui vient d'apparaître (« ✅ Les avis viennent d'apparaître, regarde l'onglet »). Pas de détails techniques.
+- Une tâche longue (installation, construction) : lance-la en arrière-plan et donne la barre pendant ce temps.
+
 ## Temps 1 · Les textes d'abord (le site, c'est d'abord ce qu'il dit)
 Écris les textes de toute la page à partir du cahier, dans la voix de l'élève (ses mots, tutoiement ou vouvoiement selon sa cliente), en respectant aussi les règles de texte de taste-skill (`copy.md`, `copy-voice.md`). Contenu d'un site vitrine qui vend :
 1. **Haut de page** : le titre dit le résultat ET le métier pour la cliente (ex. « Home organiser à Angers : une maison qui respire, sans y passer tes week-ends »). Une ligne qui dit pour qui et comment. Le bouton principal (prochaine étape 🌓).
