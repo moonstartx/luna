@@ -25,6 +25,12 @@ Pars des sections 🌑 🌒 🌓 : la cliente et ce qu'elle doit ressentir.
 4. Tu as des photos de toi ? (portrait, en train de travailler, ton lieu) Où sont-elles ?
 5. Tu as un logo ? Sinon, ton nom écrit dans une belle police suffit très bien pour commencer.
 
+## Avant de proposer (toi, en silence) : regarde de vrais sites
+1. **Le métier** : ouvre `references/sites-par-metier.md`, prends la section du métier de l'élève (ou la plus proche). Ouvre 3 de ces sites avec playwright, prends une capture ordi de chacun. Note la « grammaire » du métier.
+2. **Les styles complets** : va sur https://styles.refero.design et cherche 2 ou 3 fiches dont l'ambiance colle aux 3 mots (filtres d'ambiance, ou les styles « crème éditorial », « papier chaud », « atelier monochrome »…). Lis leur DESIGN.md : palette, typo, espacements, imagerie, à faire / à ne pas faire. On reprend leur façon de penser, jamais les couleurs ou polices exactes d'une marque.
+3. Les références de l'élève (`inspirations/`) passent avant tout.
+Dis à l'élève, en une ligne, ce que tu as regardé : « J'ai regardé 3 sites de [métier] qui marchent et 2 styles qui collent à ton ambiance. »
+
 ## Construire la charte
 - **3 mots d'ambiance**, tirés des réponses (ex. « calme, chaleureux, net »).
 - **Ce qu'on emprunte aux références** : « On emprunte l'ambiance, on ne copie pas. » Une ligne par référence.
@@ -52,6 +58,7 @@ L'élève tranche à l'œil. Ajuste si besoin (« plus chaud », « moins sage �
 
 ## Validation
 Écris la section 🌔 (hex, polices, photos et leur emplacement, logo, à éviter), statut `✅ validé le JJ/MM/AAAA`.
+Puis remplis **`fiche-de-style.md`** dans le dossier de l'élève, à partir de `references/fiche-de-style-modele.md` : chaque valeur chiffrée (hex, px, graisses, rayons), les composants, le à faire / à ne pas faire et les 5 consignes pour l'IA. C'est la bible de l'étape design. L'élève ne la lit pas, ne la lui montre pas.
 > ✅ Charte validée, ton cahier des charges est à jour.
 > Ton ambiance : … · … · …
 > Prochaine étape : **go design** (on construit ton site)
