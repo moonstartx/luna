@@ -1,0 +1,12 @@
+{
+  "name": "moonstart",
+  "description": "Les outils Moonstart pour lancer ton activité.",
+  "owner": { "name": "Moonstart" },
+  "plugins": [
+    {
+      "name": "luna",
+      "source": "./plugins/luna",
+      "description": "Luna, l'assistante Moonstart : de ton idée à ton site vitrine en ligne."
+    }
+  ]
+}
