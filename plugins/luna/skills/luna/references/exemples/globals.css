@@ -1,0 +1,37 @@
+/* EXEMPLE LUNA · site de Claire, validé le 16/12/2026. Les couleurs viennent de SA fiche de style : mets celles de ton élève. */
+@import "tailwindcss";
+
+@theme inline {
+  --color-tuffeau: #faf6ee;
+  --color-tuffeau-2: #f1ebdf;
+  --color-lin: #e6ddcc;
+  --color-ardoise: #34505f;
+  --color-nuit: #1f2b33;
+  --color-nuit-2: #2a3841;
+  --color-brique: #b4472a;
+  --color-brique-2: #9c3b22;
+  --font-sans: var(--font-hanken);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-tuffeau);
+  color: var(--color-nuit);
+  font-family: var(--font-hanken), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-brique);
+  color: var(--color-tuffeau);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

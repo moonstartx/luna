@@ -36,7 +36,7 @@ Dis à l'élève, en une ligne, ce que tu as regardé : « J'ai regardé quelque
 - **3 mots d'ambiance**, tirés des réponses (ex. « calme, chaleureux, net »).
 - **Ce qu'on emprunte aux références** : « On emprunte l'ambiance, on ne copie pas. » Une ligne par référence.
 - **2 palettes au choix** (A et B), 4 couleurs chacune avec leur code hex : fond · texte · couleur principale · accent (boutons, détails). Une phrase pour dire pourquoi elle colle à la cliente.
-- **2 duos de polices au choix**, issues du catalogue de taste-skill : une pour les titres, une pour le texte (ou une seule famille en 2 graisses).
+- **2 duos de polices au choix**, issues du catalogue de taste-skill : une pour les titres, une pour le texte (ou une seule famille en 2 graisses). Les titres du site seront énormes et fins : au moins un des 2 choix doit rester beau en graisse fine et en très grand.
 - **Photos** : liste de ce qu'il faut (1 portrait lumineux, 1 en action, 2 ou 3 d'ambiance). Les vraies photos de l'élève battent toujours les images générées : la cliente achète une personne.
 - **Logo** : pas obligatoire. Le nom en texte, dans la police des titres, suffit.
 

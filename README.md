@@ -35,7 +35,7 @@ Puis tape `/reload-plugins` (ou relance Claude) et écris « salut Luna ».
 ## Ce qui s'installe avec Luna
 Une seule installation ajoute aussi les meilleurs outils de design web, que Luna utilise pour toi :
 - **frontend-design** (Anthropic) : une vraie direction visuelle, pas de look générique.
-- **taste-skill** (leonxlnx, MIT) : sections et mises en page de niveau pro.
+- **taste-skill** (leonxlnx, MIT) : palettes et duos de polices pensés par métier, pour la charte.
 - **ui-ux-pro-max** (nextlevelbuilder, MIT) : palettes, polices et règles UX.
 - **impeccable** (Paul Bakaus, Apache-2.0) : audit et finition du design.
 - **playwright** (Microsoft) : Luna voit ton site dans un vrai navigateur, sur ordi et téléphone. Il a besoin de Node.js (gratuit, nodejs.org).
