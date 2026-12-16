@@ -31,3 +31,12 @@ Claude lancera cette commande (clique Oui quand il demande la permission) :
 claude plugin install luna --marketplace moonstartx/luna
 ```
 Puis tape `/reload-plugins` (ou relance Claude) et écris « salut Luna ».
+
+## Ce qui s'installe avec Luna
+Une seule installation ajoute aussi les meilleurs outils de design web, que Luna utilise pour toi :
+- **frontend-design** (Anthropic) : une vraie direction visuelle, pas de look générique.
+- **taste-skill** (leonxlnx, MIT) : sections et mises en page de niveau pro.
+- **ui-ux-pro-max** (nextlevelbuilder, MIT) : palettes, polices et règles UX.
+- **impeccable** (Paul Bakaus, Apache-2.0) : audit et finition du design.
+- **playwright** (Microsoft) : Luna voit ton site dans un vrai navigateur, sur ordi et téléphone. Il a besoin de Node.js (gratuit, nodejs.org).
+Merci à leurs auteurs. Chaque outil garde sa licence, dans son propre dépôt.

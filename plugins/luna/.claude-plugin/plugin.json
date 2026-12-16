@@ -1,6 +1,13 @@
 {
   "name": "luna",
-  "description": "Luna, l'assistante Moonstart : de ton idée à ton site vitrine en ligne. Positionnement, persona, offre, charte graphique, design.",
-  "version": "1.0.0",
-  "author": { "name": "Moonstart" }
+  "description": "Luna, l'assistante Moonstart : de ton idée à ton site vitrine en ligne. Positionnement, persona, offre, charte graphique, design. Installe avec elle les meilleurs outils de design web.",
+  "version": "1.1.0",
+  "author": { "name": "Moonstart" },
+  "dependencies": [
+    "impeccable",
+    "taste-skill",
+    "ui-ux-pro-max",
+    "frontend-design@claude-plugins-official",
+    "playwright@claude-plugins-official"
+  ]
 }

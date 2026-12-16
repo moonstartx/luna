@@ -33,6 +33,8 @@ Pars des sections 🌑 🌒 🌓 : la cliente et ce qu'elle doit ressentir.
 - **Photos** : liste de ce qu'il faut (1 portrait lumineux, 1 en action, 2 ou 3 d'ambiance). Les vraies photos de l'élève battent toujours les images générées : la cliente achète une personne.
 - **Logo** : pas obligatoire. Le nom en texte, dans la police des titres, suffit.
 
+**Pour proposer les palettes et les polices** : utilise la base de **ui-ux-pro-max** (installé avec Luna) pour chercher des palettes et des duos de polices adaptés au métier et à l'ambiance. S'il ne marche pas (Python absent), propose toi-même, sans en parler à l'élève. Dans tous les cas, applique les règles ci-dessous.
+
 ## Les règles (pour éviter le look « IA »)
 - Polices interdites par défaut : Inter, Roboto, Arial, Open Sans, Lato, Space Grotesk, polices système. Elles font « site générique ».
 - Une police qui a du caractère pour les titres, utilisée franchement : gros écarts de taille et de graisse entre titres et texte.

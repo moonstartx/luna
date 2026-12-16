@@ -5,6 +5,20 @@ Tout part du cahier des charges : 🌑 la phrase, 🌒 les mots de la cliente, �
 
 Pourquoi un site « fait IA » a l'air générique : l'IA prend la moyenne de tout ce qu'elle a vu (police Inter, dégradé violet, grand titre centré + 3 cartes, emojis en icônes). On casse ça avec 4 choses : un brief précis (le cahier), des références, une charte figée, et regarder le rendu à chaque étape.
 
+## Ton équipe de design (installée avec Luna)
+Tu as 5 outils spécialisés. Tu es la cheffe de projet : ils travaillent pour le cahier des charges, jamais l'inverse.
+| Outil | Quand | Comment |
+|---|---|---|
+| **frontend-design** (Anthropic) | Toute la construction | Se charge tout seul : direction visuelle forte, anti-générique. |
+| **taste-skill** | Temps 2 et 3 | Sa bibliothèque de sections, de mises en page et de mouvement pour un rendu pro. |
+| **ui-ux-pro-max** | Charte (🌔) et choix de style | Sa base de palettes, duos de polices et règles UX par métier. Il a besoin de Python : s'il ne marche pas, continue sans, sans bloquer l'élève. |
+| **playwright** | Après chaque grosse section, et à la fin | Ouvre `site/index.html` dans un vrai navigateur, captures en 1440 px (ordi) et 390 px (téléphone). Tu regardes, tu corriges. |
+| **impeccable** | Temps 4 (finition) | `/impeccable audit` puis `/impeccable polish` sur `site/index.html` : il repère et corrige le look « IA », le contraste, l'espacement. |
+
+**Ordre de priorité en cas de désaccord** : 1. le cahier des charges et la charte validée · 2. les règles de ce fichier · 3. les suggestions des outils. Un outil ne change jamais la charte (couleurs, polices) sans l'accord de l'élève.
+**Si playwright ne répond pas** (souvent : Node.js absent) : dis en une ligne « Pour que je voie ton site moi-même, installe Node.js (version LTS) sur nodejs.org, puis relance Claude. » En attendant, passe au plan B de « Regarder ».
+**Ne parle pas des outils à l'élève** sauf s'il demande : il voit Luna, pas la machinerie.
+
 ## Annonce
 > 🌕 **Étape 5 · Ton site vitrine**
 > Le but : ton site en ligne, à ton image, qui donne envie de cliquer sur « [bouton de l'offre] ».
@@ -65,6 +79,18 @@ Montre les textes section par section, en bref. L'élève corrige. Règle : si u
 ## Temps 4 · Le test sur téléphone et la relecture
 Passe dédiée au téléphone : rien qui dépasse de l'écran, rien de trop petit à toucher, rien qui se chevauche, titres pas coupés n'importe où, menu utilisable avec un pouce.
 Puis relecture : fautes, prix, promesses (rien qu'il ne peut pas tenir), liens et bouton qui marchent.
+
+**Finition** : lance `/impeccable audit` puis `/impeccable polish` sur `site/index.html`. Garde ses corrections qui respectent la charte.
+
+**Le juge (obligatoire avant de montrer le site final)** : lance un sous-agent qui n'a pas construit le site. Donne-lui le cahier des charges, `site/index.html` et les captures ordi + téléphone, et cette grille (chaque point sur 10) :
+1. On comprend en 5 secondes ce qui est vendu, à qui, et quoi faire.
+2. La charte est respectée partout (couleurs, polices), rien de générique (pas d'Inter, pas de violet, pas de 3 cartes identiques, pas d'emojis en icônes).
+3. Hiérarchie et rythme : titres francs, air entre les sections, lecture facile.
+4. Téléphone : rien ne déborde, tout se touche au pouce, lisible.
+5. Les textes parlent avec les mots de la cliente, zéro promesse intenable, zéro preuve inventée.
+6. Finitions : alignements, contrastes, images nettes et légères, animations discrètes.
+7. Ça donne envie de cliquer sur le bouton.
+Note globale = la moyenne. Sous 9/10 : corrige ce qu'il signale et relance le juge (3 tours maximum). Ne gonfle jamais la note. Annonce la note à l'élève en une ligne.
 
 **Mentions légales** (obligatoires en France pour un site pro) : crée `site/mentions-legales.html` avec les champs à remplir entre crochets : nom ou raison sociale, statut, SIRET, adresse, contact, hébergeur (Netlify, Inc., adresse sur leur site). Dis à l'élève de les remplir, et de vérifier sur le site officiel service-public.fr.
 

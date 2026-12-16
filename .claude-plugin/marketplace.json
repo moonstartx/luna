@@ -2,11 +2,32 @@
   "name": "moonstart",
   "description": "Les outils Moonstart pour lancer ton activité.",
   "owner": { "name": "Moonstart" },
+  "allowCrossMarketplaceDependenciesOn": ["claude-plugins-official"],
   "plugins": [
     {
       "name": "luna",
       "source": "./plugins/luna",
-      "description": "Luna, l'assistante Moonstart : de ton idée à ton site vitrine en ligne."
+      "description": "Luna, l'assistante Moonstart : de ton idée à ton site vitrine en ligne. Installe aussi les meilleurs outils de design web."
+    },
+    {
+      "name": "impeccable",
+      "source": { "source": "git-subdir", "url": "https://github.com/pbakaus/impeccable.git", "path": "plugin" },
+      "description": "Impeccable (Paul Bakaus, Apache-2.0) : audit, critique et finition du design, détecte le look « fait par une IA ».",
+      "homepage": "https://impeccable.style"
+    },
+    {
+      "name": "taste-skill",
+      "source": { "source": "url", "url": "https://github.com/Leonxlnx/taste-skill.git" },
+      "description": "taste-skill (leonxlnx, MIT) : sites d'entreprise de niveau pro, vérifiés dans un vrai navigateur.",
+      "skills": ["./skills/taste-skill"],
+      "strict": false,
+      "homepage": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": { "source": "url", "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git" },
+      "description": "UI UX Pro Max (nextlevelbuilder, MIT) : base de styles, palettes, duos de polices et règles UX.",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     }
   ]
 }
