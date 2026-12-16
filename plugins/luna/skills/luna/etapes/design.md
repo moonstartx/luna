@@ -77,6 +77,10 @@ Montre les textes en bref. L'élève corrige. Si un mot ne sonne pas comme lui, 
 - Il n'en a pas, ou pas assez : prends des photos libres de droits (Unsplash, Pexels et autres banques gratuites) avec l'outil photos de taste-skill (`scripts/photos.mjs`, voir son `photos.md`). Choisis-les cohérentes entre elles (même lumière, même ambiance, le métier et la cliente de l'élève). Les crédits vont dans une ligne du pied de page.
 - Dis à l'élève : « J'ai mis des photos libres de droits en attendant les tiennes. Ton portrait, c'est la priorité : face à une fenêtre, lumière du jour, fond simple. Prends-en 20 au téléphone, on garde la meilleure. » Note dans le cahier la liste des photos à remplacer.
 - Une photo libre ne se fait jamais passer pour l'élève, ses clientes ou son lieu (pas de « moi » sous un inconnu).
+- **Une seule séance photo, en apparence** : toutes les photos doivent avoir la même lumière et les mêmes tons, accordés à la palette. Cherche-les dans la même série ou chez le même photographe (Unsplash, Pexels). Sinon, applique le même étalonnage à toutes (filtre CSS ou léger voile de la couleur de la marque). Des photos de styles différents = site amateur, même si chaque photo est belle.
+- Le haut de page a besoin d'UNE photo forte, avec une personne de préférence, assez grande pour tenir en plein cadre.
+
+**La barre minimum** : ouvre d'abord les 2 sites de la section 0 de `references/sites-par-metier.md` (Zenora, Momcare). Le site de l'élève doit être au moins à ce niveau. Respecte leurs 6 points communs, surtout : une mise en page différente à chaque section, une section sombre, une photo pleine largeur, des éléments qui se chevauchent.
 
 **Le plan de page** (avant de coder) : relis la grammaire du métier (`references/sites-par-metier.md`), les captures et la composition notées à l'étape charte. Le copywriting décide : chaque section sert le message, le composant suit. Pour chaque section du Temps 1, choisis 1 composant dans `references/composants/` (le bon pour ce métier et ces photos, jamais le même partout). Note le plan dans `site/PLAN.md` : section → composant → pourquoi.
 
@@ -95,6 +99,8 @@ Montre les textes en bref. L'élève corrige. Si un mot ne sonne pas comme lui, 
   - Version légère : tout dans `site/` (page, `assets/`). Version React : `npm run build` doit passer sans erreur et produire `site/out/`. Aucun serveur à faire tourner dans les deux cas.
 - Ensuite la finition : `/impeccable audit` puis `/impeccable polish` sur la page. Garde ses corrections qui respectent la charte, puis relance `gate.mjs`.
 - Mentions légales : voir plus bas.
+
+**Avant de montrer** : mets ta capture à côté de celles de Zenora et Momcare. Si ton site a l'air d'un modèle à côté (même cadre répété, photos qui ne vont pas ensemble, haut de page sans photo forte), corrige avant de le montrer.
 
 **Montre le résultat** : les captures ordi et téléphone de toute la page, et ouvre le site dans son navigateur. L'élève dit ce qui le gêne en une phrase, tu corriges.
 

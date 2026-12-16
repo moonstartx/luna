@@ -3,6 +3,19 @@
 > Vérifiés en ligne le 16/12/2026. Ce n'est PAS un rangement obligatoire : le métier donne la « grammaire » (ce que la cliente s'attend à trouver), mais le style se choisit sur le message, l'ambiance et la cliente (🌑 🌒 🌓, 3 mots de la charte). Une home organiser au message chic et calme peut emprunter au pilates privé ou à l'architecte. Pioche dans toute la bibliothèque, prends une capture ordi de chaque site retenu, et note ce que tu empruntes à chacun. On emprunte une ambiance, une structure, un traitement photo. On ne copie jamais un texte, un logo, une couleur de marque ou une mise en page à l'identique. Toujours 3 références mélangées, jamais une seule.
 > Un site ne répond plus ? Passe au suivant et signale-le dans le rapport.
 
+## 0. La barre minimum (choisie par Thomas)
+Le site de l'élève doit être AU MOINS à ce niveau. Regarde-les en premier, à chaque fois.
+- **Zenora** · https://zenora-template.webflow.io · Haut de page = une grande photo plein cadre d'une personne, fond de la même couleur que la marque, titre énorme en bas à gauche, petit encart flottant avec une vignette. Ensuite : logos, 3 grandes photos de même lumière, une bande photo pleine largeur avec le texte posé dessus, une section sombre pour les avis (photo + 2 cartes), beaucoup de vide.
+- **Momcare** · https://momcaretemplate.webflow.io · Titre serif italique géant à gauche, grande photo arrondie à droite, une carte avis + produit qui CHEVAUCHE la photo. Ensuite : un collage asymétrique de 3 photos autour d'un texte centré, des cartes produit douces, une bande photo plein écran avec une carte flottante.
+- **Ce qu'ils ont en commun (le niveau pro)** :
+  1. Des photos qui ont l'air d'une même séance : même lumière, même étalonnage, couleurs accordées à la palette du site.
+  2. Le haut de page tient sur une photo forte et un titre énorme. Presque pas de texte.
+  3. Chaque section a une mise en page DIFFÉRENTE (plein cadre, collage, grille, bande sombre, éléments qui se chevauchent). Jamais 3 fois « titre + texte + photo dans un cadre ».
+  4. Au moins une section sombre ou colorée, et au moins une photo pleine largeur.
+  5. Des éléments qui se superposent (carte sur photo, vignette flottante) : c'est ce qui fait « designé » et pas « modèle ».
+  6. Peu de mots par section, beaucoup de vide, une typo à 2 tailles très éloignées.
+- **Où trouver d'autres sites de ce niveau** : les modèles premium de https://webflow.com/templates et https://www.framer.com/marketplace/templates/ (filtrer par métier ou ambiance). Ouvre-en 2 ou 3 proches du message de l'élève.
+
 ## 1. Santé et bien-être en solo (coach, naturo, psy, sophro, yoga, diététique)
 **La grammaire** : le nom de la personne en titre, une promesse douce en une ligne, sa vraie photo, puis rendez-vous, prestations par public, cadre ou éthique, avis.
 - **Méline Gobet, kinésiologue** · https://melinegobet.fr · France · Haut de page : métier en gros titre + promesse + photo au cabinet. Sections : citation, la pratique, 3 prestations par public, galerie, déontologie, avis, contact avec horaires.
