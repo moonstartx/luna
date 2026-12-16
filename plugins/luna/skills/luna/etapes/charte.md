@@ -26,10 +26,11 @@ Pars des sections 🌑 🌒 🌓 : la cliente et ce qu'elle doit ressentir.
 5. Tu as un logo ? Sinon, ton nom écrit dans une belle police suffit très bien pour commencer.
 
 ## Avant de proposer (toi, en silence) : regarde de vrais sites
-1. **Le métier** : ouvre `references/sites-par-metier.md`, prends la section du métier de l'élève (ou la plus proche). Ouvre 3 de ces sites avec playwright, prends une capture ordi de chacun. Note la « grammaire » du métier.
+1. **Les sites de référence** : ouvre `references/sites-par-metier.md`. Lis la « grammaire » du métier de l'élève (ce que sa cliente s'attend à trouver). Puis choisis 3 ou 4 sites dans TOUTE la bibliothèque, pas seulement son métier, selon ce qui colle à son message, ses 3 mots d'ambiance et sa cliente. Ouvre-les avec playwright, capture ordi de chacun.
 2. **Les styles complets** : va sur https://styles.refero.design et cherche 2 ou 3 fiches dont l'ambiance colle aux 3 mots (filtres d'ambiance, ou les styles « crème éditorial », « papier chaud », « atelier monochrome »…). Lis leur DESIGN.md : palette, typo, espacements, imagerie, à faire / à ne pas faire. On reprend leur façon de penser, jamais les couleurs ou polices exactes d'une marque.
 3. Les références de l'élève (`inspirations/`) passent avant tout.
-Dis à l'élève, en une ligne, ce que tu as regardé : « J'ai regardé 3 sites de [métier] qui marchent et 2 styles qui collent à ton ambiance. »
+4. **Compose** : un peu de l'un, un peu de l'autre. Par exemple la typo et le vide de l'un, le traitement photo d'un autre, le rythme des sections d'un troisième. Le tout doit rester harmonieux : une seule direction, pas un patchwork. Note dans le cahier ce que tu prends à chacun.
+Dis à l'élève, en une ligne, ce que tu as regardé : « J'ai regardé quelques sites qui marchent et des styles qui collent à ton message. »
 
 ## Construire la charte
 - **3 mots d'ambiance**, tirés des réponses (ex. « calme, chaleureux, net »).

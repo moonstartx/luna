@@ -1,6 +1,6 @@
 # Sites de référence par métier
 
-> Vérifiés en ligne le 16/12/2026. À l'étape 🌕 Design : ouvre 3 sites du métier de l'élève (ou du métier le plus proche), prends une capture ordi de chacun, et note ce que tu empruntes. On emprunte une ambiance, une structure, un traitement photo. On ne copie jamais un texte, un logo, une couleur de marque ou une mise en page à l'identique. Toujours 3 références mélangées, jamais une seule.
+> Vérifiés en ligne le 16/12/2026. Ce n'est PAS un rangement obligatoire : le métier donne la « grammaire » (ce que la cliente s'attend à trouver), mais le style se choisit sur le message, l'ambiance et la cliente (🌑 🌒 🌓, 3 mots de la charte). Une home organiser au message chic et calme peut emprunter au pilates privé ou à l'architecte. Pioche dans toute la bibliothèque, prends une capture ordi de chaque site retenu, et note ce que tu empruntes à chacun. On emprunte une ambiance, une structure, un traitement photo. On ne copie jamais un texte, un logo, une couleur de marque ou une mise en page à l'identique. Toujours 3 références mélangées, jamais une seule.
 > Un site ne répond plus ? Passe au suivant et signale-le dans le rapport.
 
 ## 1. Santé et bien-être en solo (coach, naturo, psy, sophro, yoga, diététique)
