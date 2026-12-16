@@ -56,7 +56,7 @@
 - 3 mots d'ambiance :
 - Références aimées (sites, comptes) et ce qu'on leur emprunte :
 - Couleurs (hex) : fond · texte · couleur principale · accent
-- Polices : titres · texte
+- Polices : titres · texte (identifiant taste-skill : palette … · duo …)
 - Photos : (liste et emplacement des fichiers)
 - Logo : (fichier, ou « nom en texte »)
 - À éviter :

@@ -29,11 +29,13 @@ Pars des sections 🌑 🌒 🌓 : la cliente et ce qu'elle doit ressentir.
 - **3 mots d'ambiance**, tirés des réponses (ex. « calme, chaleureux, net »).
 - **Ce qu'on emprunte aux références** : « On emprunte l'ambiance, on ne copie pas. » Une ligne par référence.
 - **2 palettes au choix** (A et B), 4 couleurs chacune avec leur code hex : fond · texte · couleur principale · accent (boutons, détails). Une phrase pour dire pourquoi elle colle à la cliente.
-- **2 duos de polices au choix**, gratuites sur Bunny Fonts (fonts.bunny.net, même catalogue que Google Fonts, plus sûr pour le RGPD) : une pour les titres, une pour le texte (ou une seule famille en 2 graisses).
+- **2 duos de polices au choix**, issues du catalogue de taste-skill : une pour les titres, une pour le texte (ou une seule famille en 2 graisses).
 - **Photos** : liste de ce qu'il faut (1 portrait lumineux, 1 en action, 2 ou 3 d'ambiance). Les vraies photos de l'élève battent toujours les images générées : la cliente achète une personne.
 - **Logo** : pas obligatoire. Le nom en texte, dans la police des titres, suffit.
 
-**Pour proposer les palettes et les polices** : utilise la base de **ui-ux-pro-max** (installé avec Luna) pour chercher des palettes et des duos de polices adaptés au métier et à l'ambiance. S'il ne marche pas (Python absent), propose toi-même, sans en parler à l'élève. Dans tous les cas, applique les règles ci-dessous.
+**Pour proposer les palettes et les polices** : utilise taste-skill (installé avec Luna, il a besoin de Node.js 22+). Trouve son dossier (cherche `skills/taste-skill/scripts/start.mjs` dans `~/.claude/plugins`), puis lance depuis le dossier de l'élève :
+`node <dossier>/scripts/start.mjs deal --page <service ou place> --trade "<métier>" --history .taste-skill/history.json`
+Il donne 3 palettes et 3 duos de polices faits pour ce métier. Propose-en 2 (A et B) à l'élève, et note dans le cahier l'identifiant de la palette et du duo choisis : l'étape design s'en sert. Sans Node.js : propose toi-même (ou avec ui-ux-pro-max), sans bloquer l'élève.
 
 ## Les règles (pour éviter le look « IA »)
 - Polices interdites par défaut : Inter, Roboto, Arial, Open Sans, Lato, Space Grotesk, polices système. Elles font « site générique ».
